@@ -1,0 +1,5 @@
+
+{
+  "name": "vCard to Excel Converter",
+  "description": "A simple and efficient tool to convert vCard (.vcf) contact files into structured Excel (.xlsx) spreadsheets, ideal for managing large contact lists."
+}
